@@ -1,3 +1,5 @@
+![euro_Office](https://codeberg.org/euro_Office/artwork/raw/branch/main/assets/banner.png)
+
 # Artwork
 
 > **Disclaimer:** euro_Office is an independent open-source fork hosted on Codeberg and is not affiliated with, endorsed by, or controlled by any of the upstream projects or integration providers referenced in this repository (including ONLYOFFICE, Ascensio System SIA, and others). euro_Office is entirely separate from "Euro-Office" (a GitHub organization associated with Nextcloud and IONOS). euro_Office maintains its own development roadmap, release cycle, and support channels.
@@ -23,10 +25,16 @@ pure geometric compositions.
 
 | File | Description | Format |
 |------|-------------|--------|
+| `assets/banner.svg` | README banner (1280x320) | SVG |
+| `assets/banner.png` | README banner rasterized (1280x320) | PNG |
 | `assets/logo.svg` | Primary logo mark | SVG |
 | `assets/teaser.svg` | Wide teaser composition | SVG |
 | `assets/logo.png` | Logo rasterized (1024x1024) | PNG |
 | `assets/teaser.png` | Teaser rasterized (1920x1080) | PNG |
+
+## Banner
+
+![Banner](assets/banner.png)
 
 ## Teaser
 
