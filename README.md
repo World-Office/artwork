@@ -1,19 +1,15 @@
-![euro_Office](https://codeberg.org/euro_Office/artwork/raw/branch/main/assets/banner.png)
+![World-Office Banner](assets/banner.png)
 
 # Artwork
 
-> **Disclaimer:** euro_Office is an independent open-source fork hosted on Codeberg and is not affiliated with, endorsed by, or controlled by any of the upstream projects or integration providers referenced in this repository (including ONLYOFFICE, Ascensio System SIA, and others). euro_Office is entirely separate from "Euro-Office" (a GitHub organization associated with Nextcloud and IONOS). euro_Office maintains its own development roadmap, release cycle, and support channels.
->
-All meaningful pull requests from ONLYOFFICE and Euro-Office on GitHub have been reviewed and, where applicable, synced into this fork. An automated watch is in place that continuously monitors and integrates relevant upstream developments.
-
-Abstract geometric artwork inspired by modern deconstructivist architecture.
-
-## Deconstructivist Prism
+Abstract geometric artwork for World-Office.
 
 An exploration of crystalline architectural forms through geometric abstraction.
 Drawing inspiration from the works of Zaha Hadid, Daniel Libeskind, and Frank Gehry,
 this series transforms the angular dynamism of deconstructivist buildings into
 pure geometric compositions.
+
+## Deconstructivist Prism
 
 ### Design Language
 - **Faceted planes** suggesting 3D architectural volumes viewed from oblique angles
@@ -31,6 +27,19 @@ pure geometric compositions.
 | `assets/teaser.svg` | Wide teaser composition | SVG |
 | `assets/logo.png` | Logo rasterized (1024x1024) | PNG |
 | `assets/teaser.png` | Teaser rasterized (1920x1080) | PNG |
+| `assets/favicon.ico` | Browser favicon | ICO |
+| `assets/logo-16.png` | Logo 16x16 | PNG |
+| `assets/logo-32.png` | Logo 32x32 | PNG |
+| `assets/logo-48.png` | Logo 48x48 | PNG |
+| `assets/logo-64.png` | Logo 64x64 | PNG |
+| `assets/logo-128.png` | Logo 128x128 | PNG |
+| `assets/logo-256.png` | Logo 256x256 | PNG |
+| `assets/logo-512.png` | Logo 512x512 | PNG |
+| `assets/logo-1024.png` | Logo 1024x1024 | PNG |
+| `assets/apple-touch-icon.png` | Apple touch icon (180x180) | PNG |
+| `assets/android-chrome-192.png` | Android Chrome 192x192 | PNG |
+| `assets/android-chrome-512.png` | Android Chrome 512x512 | PNG |
+| `assets/favicon-194.png` | Favicon 194x194 | PNG |
 
 ## Banner
 
@@ -43,6 +52,10 @@ pure geometric compositions.
 ## Logo
 
 ![Logo](assets/logo.png)
+
+## License
+
+MIT — see [LICENSE](LICENSE)
 
 ## Tools
 - [Inkscape](https://inkscape.org/) — SVG creation and export
