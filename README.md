@@ -41,10 +41,6 @@ pure geometric compositions.
 | `assets/android-chrome-512.png` | Android Chrome 512x512 | PNG |
 | `assets/favicon-194.png` | Favicon 194x194 | PNG |
 
-## Banner
-
-![Banner](assets/banner.png)
-
 ## Teaser
 
 ![Teaser](assets/teaser.png)
