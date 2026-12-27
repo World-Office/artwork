@@ -22,7 +22,7 @@ pure geometric compositions.
 | File | Description | Format |
 |------|-------------|--------|
 | `assets/banner.svg` | README banner (1280x320) | SVG |
-| `assets/banner.png` | README banner rasterized (1280x320) | PNG |
+| `assets/banner.png` | README banner rasterized (4000x1000) | PNG |
 | `assets/logo.svg` | Primary logo mark | SVG |
 | `assets/teaser.svg` | Wide teaser composition | SVG |
 | `assets/logo.png` | Logo rasterized (1024x1024) | PNG |
